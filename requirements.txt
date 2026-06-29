@@ -1,0 +1,6 @@
+streamlit>=1.32.0
+langgraph>=0.2.0
+langchain-core>=0.2.0
+langchain-ollama>=0.1.0
+duckduckgo-search>=6.2.0
+requests>=2.31.0
